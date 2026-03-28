@@ -8,8 +8,5 @@ public class UnauthorizedException extends BackendException {
     public UnauthorizedException(String detailMessage) {
         super(detailMessage, httpStatusCode);
     }
-    public UnauthorizedException(String message, String detailMessage) {
-        super(message, detailMessage, httpStatusCode);
-    }
 }
 

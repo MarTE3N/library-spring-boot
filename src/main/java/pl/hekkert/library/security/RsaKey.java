@@ -9,7 +9,7 @@ import java.security.spec.X509EncodedKeySpec;
 import java.util.Base64;
 
 public class RsaKey {
-    public static org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(RsaKey.class);
+    public static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(RsaKey.class);
 
     public static PublicKey loadPublicKey(Path path) throws IOException, NoSuchAlgorithmException, InvalidKeySpecException {
         String pem = Files.readString(path)

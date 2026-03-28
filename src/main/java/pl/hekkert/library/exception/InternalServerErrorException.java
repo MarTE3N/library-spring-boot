@@ -8,8 +8,5 @@ public class InternalServerErrorException extends BackendException {
     public InternalServerErrorException(String detailMessage) {
         super(detailMessage, httpStatusCode);
     }
-    public InternalServerErrorException(String message, String detailMessage) {
-        super(message, detailMessage, httpStatusCode);
-    }
 }
 

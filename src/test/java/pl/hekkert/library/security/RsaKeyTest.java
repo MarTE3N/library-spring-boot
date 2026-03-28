@@ -21,7 +21,7 @@ class RsaKeyTest {
     Path privPath;
 
     @BeforeEach
-    void setUp() throws Exception {
+    void setUp() {
         pubPath = tempDir.resolve("test_public.pem");
         privPath = tempDir.resolve("test_private.pem");
     }

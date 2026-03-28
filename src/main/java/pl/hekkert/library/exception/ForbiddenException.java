@@ -8,8 +8,5 @@ public class ForbiddenException extends BackendException {
     public ForbiddenException(String detailMessage) {
         super(detailMessage, httpStatusCode);
     }
-    public ForbiddenException(String message, String detailMessage) {
-        super(message, detailMessage, httpStatusCode);
-    }
 }
 

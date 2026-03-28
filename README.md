@@ -5,7 +5,7 @@ A Spring Boot application with a PostgreSQL database managed via Docker.
 ## Requirements
 - Java 25
 - Docker & Docker Compose
-- Make ( optional, but recommended )
+- Make (optional, but recommended)
 
 
 ## How to use it
@@ -24,7 +24,7 @@ export DB_PASSWORD=toor
    - `make docker_reset` - Deletes database volumes and starts with a clean state.
 
 
-### Windows (without make)
+### Windows (without `make`)
 
 1. **Set environment variables**
 ```bash

@@ -1,6 +1,6 @@
 package pl.hekkert.library.security;
 
-import org.apache.tomcat.util.http.parser.Authorization;
+
 import org.jspecify.annotations.Nullable;
 import org.springframework.security.authentication.AbstractAuthenticationToken;
 import org.springframework.security.core.Authentication;

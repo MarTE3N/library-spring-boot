@@ -8,8 +8,5 @@ public class NotFoundException extends BackendException {
     public NotFoundException(String detailMessage) {
         super(detailMessage, httpStatusCode);
     }
-    public NotFoundException(String message, String detailMessage) {
-        super(message, detailMessage, httpStatusCode);
-    }
 }
 

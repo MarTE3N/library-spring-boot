@@ -8,8 +8,6 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 import pl.hekkert.library.auth.dto.AuthRequest;
 import pl.hekkert.library.auth.dto.SessionResponse;
-import pl.hekkert.library.exception.BadRequestException;
-import pl.hekkert.library.exception.InternalServerErrorException;
 
 import java.net.URI;
 
@@ -17,7 +15,7 @@ import java.net.URI;
 @RequestMapping("/auth")
 public class AuthController {
 
-    AuthService authService;
+    final AuthService authService;
 
     @Autowired
     public AuthController(AuthService authService) {

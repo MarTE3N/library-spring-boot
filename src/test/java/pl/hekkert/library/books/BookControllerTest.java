@@ -1,6 +1,6 @@
 package pl.hekkert.library.books;
 
-import org.hibernate.Session;
+
 import org.jspecify.annotations.NonNull;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -15,12 +15,11 @@ import pl.hekkert.library.auth.AuthService;
 import pl.hekkert.library.auth.dto.SessionResponse;
 import pl.hekkert.library.books.dto.BookResponse;
 import pl.hekkert.library.books.dto.UpdateBookRequest;
-import pl.hekkert.library.security.UserAccessToken;
+
 
 import java.util.ArrayList;
-import java.util.Date;
 import java.util.List;
-import java.util.UUID;
+
 
 import static org.junit.jupiter.api.Assertions.*;
 

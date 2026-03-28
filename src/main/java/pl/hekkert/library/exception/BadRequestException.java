@@ -8,9 +8,6 @@ public class BadRequestException extends BackendException {
     public BadRequestException(String detailMessage) {
         super(detailMessage, httpStatusCode);
     }
-    public BadRequestException(String message, String detailMessage) {
-        super(message, detailMessage, httpStatusCode);
-    }
 }
 
 
